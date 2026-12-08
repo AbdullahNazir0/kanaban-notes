@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Kanaban Notes
+Comment=Lightweight floating sticky-note kanban
+Exec=@BIN@
+Icon=kanaban-notes
+Terminal=false
+Categories=Office;Utility;
+StartupNotify=false
+X-GNOME-UsesNotifications=false

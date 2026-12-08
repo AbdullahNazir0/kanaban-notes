@@ -1,0 +1,22 @@
+[package]
+name = "kanaban-notes"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight floating sticky-note kanban for the desktop"
+license = "MIT"
+rust-version = "1.88"
+
+[dependencies]
+iced = { version = "0.14", default-features = false, features = ["tiny-skia", "tokio", "canvas", "x11", "wayland", "linux-theme-detection", "crisp", "web-colors"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde", "clock"] }
+directories = "6"
+tray-icon = { version = "0.28", default-features = false, features = ["ksni"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+opt-level = "s"
