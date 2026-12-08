@@ -1,4 +1,5 @@
 mod app;
+mod icon;
 mod model;
 mod overview;
 mod persist;

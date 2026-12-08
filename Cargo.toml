@@ -7,13 +7,14 @@ license = "MIT"
 rust-version = "1.88"
 
 [dependencies]
-iced = { version = "0.14", default-features = false, features = ["tiny-skia", "tokio", "canvas", "x11", "wayland", "linux-theme-detection", "crisp", "web-colors"] }
+iced = { version = "0.14", default-features = false, features = ["tiny-skia", "tokio", "canvas", "image", "x11", "wayland", "linux-theme-detection", "crisp", "web-colors"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 uuid = { version = "1", features = ["v4", "serde"] }
 chrono = { version = "0.4", features = ["serde", "clock"] }
 directories = "6"
 tray-icon = { version = "0.28", default-features = false, features = ["ksni"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
 
 [profile.release]
 lto = true

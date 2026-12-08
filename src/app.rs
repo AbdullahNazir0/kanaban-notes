@@ -518,6 +518,7 @@ impl App {
             decorations: true,
             resizable: true,
             exit_on_close_request: true,
+            icon: crate::icon::window_icon(),
             ..Default::default()
         });
         open.map(|id| Message::WindowOpened(id, WindowKind::Overview))
@@ -1035,6 +1036,7 @@ fn open_sticky_task(
         resizable: true,
         exit_on_close_request: true,
         level: window::Level::Normal,
+        icon: crate::icon::window_icon(),
         ..Default::default()
     });
     open.map(move |id| Message::WindowOpened(id, WindowKind::Sticky(sticky_id)))
@@ -1047,6 +1049,7 @@ fn open_control_task() -> Task<Message> {
         decorations: true,
         resizable: false,
         exit_on_close_request: true,
+        icon: crate::icon::window_icon(),
         ..Default::default()
     });
     open.map(|id| Message::WindowOpened(id, WindowKind::Control))
